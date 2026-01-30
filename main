@@ -1,0 +1,22 @@
+Spiral pattern in leaves around a stem
+Distance between petals in a flower
+Spacing between branches on a tree
+Size increase of leaves from bottom to top
+
+
+# Nature Pattern Study: Leaf Spacing on a Plant Stem
+# Measurements were taken from a plant on campus using a ruler (cm)
+
+# Distance between consecutive leaves along the stem (in cm)
+leaf_spacing = [1.2, 1.4, 1.7, 2.1, 0.8]
+
+# Print all recorded measurements
+print("Leaf spacing measurements (cm):")
+for spacing in leaf_spacing:
+    print(spacing)
+
+# Calculate the average spacing
+average_spacing = sum(leaf_spacing) / len(leaf_spacing)
+
+# Display the average
+print("Average leaf spacing (cm):", average_spacing)
